@@ -1,1 +1,0 @@
-{"users": {"id": {"type": "INTEGER", "constraints": ["PRIMARY KEY"]}, "name": {"type": "TEXT", "constraints": ["NOT NULL"]}, "score": {"type": "REAL", "constraints": []}, "email": {"type": "TEXT", "constraints": ["UNIQUE"]}}}
